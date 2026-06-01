@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit Hope Dental Hub by Dr. Sindhu Shanmugavel, BDS. Expert family dentistry, implants, aligners, and braces. Book your appointment today!">
+    <meta name="keywords" content="Hope Dental Hub, Dr. Sindhu Shanmugavel, Dentist, Braces, Invisalign, Dental Implants">
+    <title>Hope Dental Hub | Top Dental Clinic by Dr. Sindhu Shanmugavel BDS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <button class="menu-toggle" id="mobile-menu-btn" aria-label="Open Navigation Menu">
+            &#9776;
+        </button>
+
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">Our Clinic</a>
+            <a href="#services">Treatments</a>
+            <a href="#appointment">Book Appointment</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Hope Dental Hub</h1>
+            <p>Professional, gentle, and complete family dental care by Dr. Sindhu Shanmugavel, BDS.</p>
+            <div class="timing-badge">
+                <strong>Clinic Hours:</strong> Morning: 10:30 AM - 1:30 PM | Evening: 5:00 PM - 9:00 PM
+            </div>
+            <a href="#appointment" class="btn-cta">Book an Appointment</a>
+        </section>
+
+        <!-- About Section (SEO Keyword Rich) -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>Welcome to Hope Dental Hub</h2>
+                    <p>Led by <strong>Dr. Sindhu Shanmugavel, BDS (General Dentist)</strong>, Hope Dental Hub is dedicated to providing world-class oral healthcare to our community. Our clinic combines clinical engineering expertise with a warm, patient-centered approach to ensure your dental visit is completely comfortable and stress-free.</p>
+                    
+                    <div class="hours-box">
+                        <h3>Clinical Consultation Hours</h3>
+                        <ul>
+                            <li><strong>Morning Session:</strong> 10:30 AM – 1:30 PM</li>
+                            <li><strong>Evening Session:</strong> 5:00 PM – 9:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-services-list">
+                    <h3>Our General Dental Procedures</h3>
+                    <p>We routinely perform essential preventative and corrective dental treatments including:</p>
+                    <ul class="bullet-list">
+                        <li>Comprehensive Dental Check-ups (பல் பரிசோதனை)</li>
+                        <li>Tooth Ache Treatments (பல் வலி சிகிச்சை)</li>
+                        <li>Tooth Sensitivity Management (பல் கூச்சம் சிகிச்சை)</li>
+                        <li>Root Canal Therapy (வேர் சிகிச்சை)</li>
+                        <li>Gum Disease Treatments (ஈறு நோய் சிகிச்சை)</li>
+                        <li>Professional Teeth Cleaning & Scaling (பல் சுத்தம் செய்தல்)</li>
+                        <li>Advanced Tooth Fillings (பல் அடைத்தல்)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Specialized Works Section -->
+        <section id="services" class="services">
+            <h2>Our Specialized Treatments</h2>
+            <p class="section-subtitle">Advanced restorative and cosmetic dentistry executed with absolute precision.</p>
+            
+            <div class="service-cards">
+                <!-- Card 1: Braces -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/braces.jpg') }}" alt="Orthodontics Braces treatment at Hope Dental Hub" onerror="this.src='https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1000'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Orthodontics / Braces</h3>
+                        <p class="tamil-text">(பல் சீரமைத்தல்)</p>
+                        <p>Perfectly align misaligned, crowded, or spaced teeth using advanced bracket and wire systems to restore your natural bite profile.</p>
+                    </div>
+                </article>
+
+                <!-- Card 2: Invisalign -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/invisalign.jpg') }}" alt="Invisalign clear aligners by Dr. Sindhu" onerror="this.src='https://images.unsplash.com/photo-1445527815219-ecbfec67492e?q=80&w=1000'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Invisalign Clear Aligners</h3>
+                        <p class="tamil-text">(இன்விஸலைன் சிகிச்சை)</p>
+                        <p>Straighten your teeth completely invisibly. Custom-engineered clear plastic trays designed for premium comfort and seamless aesthetics.</p>
+                    </div>
+                </article>
+
+                <!-- Card 3: Dentures -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/dentures.jpg') }}" alt="Custom complete and partial dentures replacement teeth" onerror="this.src='https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1000'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Complete & Partial Dentures</h3>
+                        <p class="tamil-text">(செயற்கை பல் பொறுத்துதல்)</p>
+                        <p>High-quality, lightweight artificial teeth structures designed to replace multiple missing teeth, restoring your speech and chewing ability.</p>
+                    </div>
+                </article>
+
+                <!-- Card 4: Bridges -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/bridge.jpg') }}" alt="Fixed porcelain dental bridges and dental crowns" onerror="this.src='https://images.unsplash.com/photo-1513224502586-d1e602410265?q=80&w=1000'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Fixed Bridges & Crowns</h3>
+                        <p class="tamil-text">(செயற்கை பல் பொறுத்துதல் - நிலையானவை)</p>
+                        <p>Permanent structural restorations that span across gaps left by missing teeth, securely anchored to give maximum structural strength.</p>
+                    </div>
+                </article>
+
+                <!-- Card 5: Implant -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/implant.jpg') }}" alt="Permanent dental implants titanium root surgery" onerror="this.src='https://images.unsplash.com/photo-1579684389782-64d84b5e901a?q=80&w=1000'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Dental Implants</h3>
+                        <p class="tamil-text">(பல் இம்ப்ளான்ட்)</p>
+                        <p>The premium, lifelong solution for missing teeth. Titanium posts placed directly into the bone structure acting as a real tooth root replacement.</p>
+                    </div>
+                </article>
+
+                <!-- Card 6: Makeover -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/makeover.jpg') }}" alt="Full mouth cosmetic dental makeover smile design" onerror="this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Full Mouth Dental Makeover</h3>
+                        <p class="tamil-text">(முழு பல் சீரமைப்பு சிகிச்சை)</p>
+                        <p>A comprehensive combination of aesthetic whitening, reshaping, and structural fixes to completely turn around heavily damaged or worn teeth.</p>
+                    </div>
+                </article>
+
+                <!-- Card 7: Pediatric -->
+                <article class="card">
+                    <div class="card-img-wrapper">
+                        <img src="{{ url_for('static', filename='images/pediatric.jpg') }}" alt="Pediatric child safe dental care at clinic" onerror="this.src='https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?q=80&w=1000'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Pediatric Dentistry</h3>
+                        <p class="tamil-text">(குழந்தைகள் நல பல் மருத்துவம்)</p>
+                        <p>Specialized, gentle dental care explicitly designed for children. Helping build healthy oral habits early on in an inviting environment.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Appointment Intake Section -->
+        <section id="appointment" class="appointment">
+            <h2>Schedule an Appointment</h2>
+            <form action="/book" method="POST" id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Seyon">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="Seyon@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (Digits only)</label>
+                    <input type="text" id="phone" name="phone" required pattern="[0-9]+" title="Numbers only." inputmode="numeric" placeholder="9876543210">
+                </div>
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Needed</label>
+                    <select id="service" name="service">
+                        <option value="Check-up">General Check-up / Procedure</option>
+                        <option value="Orthodontics">Orthodontics (Braces)</option>
+                        <option value="Invisalign">Invisalign Aligners</option>
+                        <option value="Dentures">Dentures / Bridges</option>
+                        <option value="Implant">Dental Implant</option>
+                        <option value="Makeover">Dental Makeover</option>
+                        <option value="Pediatric">Pediatric Dentistry</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">Submit Request</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hope Dental Hub. All rights reserved. Dr. Sindhu Shanmugavel BDS Clinic.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

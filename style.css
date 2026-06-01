@@ -1,0 +1,375 @@
+/* ==========================================
+   GLOBAL RESET & LAYOUT BASE
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fcfdfe;
+    color: #3f4e5a;
+    line-height: 1.7;
+    overflow-x: hidden; /* Prevents unwanted horizontal scrolling on small viewports */
+}
+
+/* ==========================================
+   HEADER NAVBAR & BRAND LOGO
+   ========================================== */
+header {
+    background: #ffffff;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    max-width: 180px; /* Gives the container a solid display boundary */
+}
+
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #0077b6;
+}
+
+/* Hidden by default on desktop monitors */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: #0077b6;
+    cursor: pointer;
+}
+
+/* ==========================================
+   HERO BANNER
+   ========================================== */
+.hero {
+    background: linear-gradient(rgba(0, 119, 182, 0.8), rgba(0, 119, 182, 0.8)), 
+                url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070') no-repeat center center/cover;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    max-width: 700px;
+}
+
+.timing-badge {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    backdrop-filter: blur(5px);
+}
+
+.btn-cta {
+    display: inline-block;
+    margin-top: 25px;
+    background: #00b4d8;
+    color: white;
+    padding: 14px 35px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
+}
+
+.btn-cta:hover {
+    background: #0077b6;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   ABOUT CLINIC SECTION
+   ========================================== */
+.about-section {
+    padding: 80px 5%;
+    background-color: #ffffff;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 50px;
+}
+
+.about-text h2 {
+    font-size: 2.2rem;
+    color: #0077b6;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #5a6b7c;
+}
+
+.hours-box {
+    background: #f4f7f6;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #00b4d8;
+}
+
+.hours-box h3 {
+    color: #0077b6;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.hours-box ul {
+    list-style: none;
+}
+
+.about-services-list {
+    background: #e2eafc;
+    padding: 35px;
+    border-radius: 16px;
+}
+
+.about-services-list h3 {
+    color: #0077b6;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.bullet-list {
+    list-style: none;
+}
+
+.bullet-list li {
+    font-size: 15px;
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 25px;
+    font-weight: 500;
+    color: #334e68;
+}
+
+.bullet-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #00b4d8;
+    font-weight: bold;
+}
+
+/* ==========================================
+   TREATMENTS GALLERY GRID
+   ========================================== */
+.services {
+    padding: 80px 5%;
+    text-align: center;
+    background: #f8fafc;
+}
+
+.services h2 {
+    font-size: 2.2rem;
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #7f8c8d;
+    margin-bottom: 50px;
+    font-size: 16px;
+}
+
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    color: #0096c7;
+    font-size: 20px;
+}
+
+.tamil-text {
+    font-size: 13px;
+    color: #9aa5b1;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* ==========================================
+   APPOINTMENT FORM
+   ========================================== */
+.appointment {
+    padding: 80px 20px;
+    background: #e2eafc;
+}
+
+.appointment h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #0077b6;
+}
+
+form {
+    max-width: 550px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,119,182,0.1);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+}
+
+.form-group input, 
+.form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #cdd5df;
+    border-radius: 8px;
+    font-size: 16px; /* 16px prevents iOS Safari from zooming automatically */
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    background: #212529;
+    color: #a8b2bd;
+}
+
+/* ==========================================
+   SMARTPHONE RESPONSIVE MEDIA QUERIES
+   ========================================== */
+@media (max-width: 768px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    .menu-toggle {
+        display: block; /* Shows toggle trigger on mobile viewports */
+    }
+
+    nav {
+        display: none; /* Conceals navigation bar options */
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        background: #ffffff;
+        padding: 20px 0;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+    }
+
+    /* JavaScript will toggle this class when mobile user taps hamburger menu button */
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 12px 0;
+        text-align: center;
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr; /* Collapses two-column screen into clean top-down format */
+        gap: 35px;
+    }
+}
